@@ -1,3 +1,6 @@
 typecheck,lint,tests: celery
 typecheck,lint,tests: pyramid-retry
 typechectk,lint,tests: sqlalchemy
+functests: build
+functests: setuptools>=45
+functests: setuptools_scm[toml]>=6.2
